@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare Infused Drink Types</title>
+</head>
+
+<body>
+
+<div style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  
+  <h3 style="text-align: center; color: #1B3A2F; margin-bottom: 24px; font-size: 24px; font-weight: 600;">
+    Compare Infused Drink Types
+  </h3>
+  
+  <p style="text-align: center; color: #666; margin-bottom: 32px; font-size: 16px;">
+    Click each option to explore key differences
+  </p>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+
+    <!-- THC Drinks -->
+    <div onclick="this.classList.toggle('active'); Array.from(this.parentElement.children).forEach(el => { if(el !== this) el.classList.remove('active'); });"
+         style="background: white; border: 2px solid #e0e0e0; border-radius: 12px; padding: 24px; cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;">
+      
+      <div style="font-size: 20px; font-weight: 600; color: #1B3A2F; margin-bottom: 12px; text-align: center;">
+        THC Drinks
+      </div>
+
+      <div class="summary" style="color: #666; font-size: 14px; text-align: center; line-height: 1.5;">
+        Psychoactive effects<br>10-15 min onset
+      </div>
+
+      <div class="details" style="display: none; margin-top: 16px; padding-top: 16px; border-top: 2px solid #1B3A2F; color: #333; font-size: 14px; line-height: 1.6;">
+        <strong style="color: #1B3A2F;">Best for:</strong> Social settings, alcohol alternatives<br><br>
+        <strong style="color: #1B3A2F;">Experience:</strong> Mild to moderate buzz depending on amount<br><br>
+        <strong style="color: #1B3A2F;">Start at:</strong> 2.5–5mg for first-time users<br><br>
+        <strong style="color: #1B3A2F;">Note:</strong> May appear on drug tests
+      </div>
+
+    </div>
+
+    <!-- CBD Drinks -->
+    <div onclick="this.classList.toggle('active'); Array.from(this.parentElement.children).forEach(el => { if(el !== this) el.classList.remove('active'); });"
+         style="background: white; border: 2px solid #e0e0e0; border-radius: 12px; padding: 24px; cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;">
+      
+      <div style="font-size: 20px; font-weight: 600; color: #1B3A2F; margin-bottom: 12px; text-align: center;">
+        CBD Drinks
+      </div>
+
+      <div class="summary" style="color: #666; font-size: 14px; text-align: center; line-height: 1.5;">
+        Non-intoxicating<br>Subtle relaxation
+      </div>
+
+      <div class="details" style="display: none; margin-top: 16px; padding-top: 16px; border-top: 2px solid #1B3A2F; color: #333; font-size: 14px; line-height: 1.6;">
+        <strong style="color: #1B3A2F;">Best for:</strong> Work, daytime, staying clear-headed<br><br>
+        <strong style="color: #1B3A2F;">Experience:</strong> Calm without impairment<br><br>
+        <strong style="color: #1B3A2F;">Testing:</strong> Non-intoxicating format<br><br>
+        <strong style="color: #1B3A2F;">Note:</strong> Review labels if taking medications
+      </div>
+
+    </div>
+
+    <!-- Botanical Drinks -->
+    <div onclick="this.classList.toggle('active'); Array.from(this.parentElement.children).forEach(el => { if(el !== this) el.classList.remove('active'); });"
+         style="background: white; border: 2px solid #e0e0e0; border-radius: 12px; padding: 24px; cursor: pointer; transition: all 0.3s ease; position: relative; overflow: hidden;">
+      
+      <div style="font-size: 20px; font-weight: 600; color: #1B3A2F; margin-bottom: 12px; text-align: center;">
+        Botanical Drinks
+      </div>
+
+      <div class="summary" style="color: #666; font-size: 14px; text-align: center; line-height: 1.5;">
+        Functional ingredients<br>No cannabis
+      </div>
+
+      <div class="details" style="display: none; margin-top: 16px; padding-top: 16px; border-top: 2px solid #1B3A2F; color: #333; font-size: 14px; line-height: 1.6;">
+        <strong style="color: #1B3A2F;">Best for:</strong> Subtle functional formats<br><br>
+        <strong style="color: #1B3A2F;">Experience:</strong> Ingredient-forward positioning<br><br>
+        <strong style="color: #1B3A2F;">Options:</strong> Adaptogens, botanicals, nootropics<br><br>
+        <strong style="color: #1B3A2F;">Note:</strong> No cannabinoid content
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<style>
+div[onclick]:hover {
+  border-color: #1B3A2F !important;
+  box-shadow: 0 4px 12px rgba(27, 58, 47, 0.15) !important;
+  transform: translateY(-2px) !important;
+}
+
+div[onclick].active {
+  background: #1B3A2F !important;
+  border-color: #1B3A2F !important;
+}
+
+div[onclick].active .summary {
+  display: none !important;
+}
+
+div[onclick].active .details {
+  display: block !important;
+  color: white !important;
+}
+
+div[onclick].active > div:first-child {
+  color: white !important;
+}
+
+div[onclick].active .details strong {
+  color: white !important;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  div[onclick] {
+    min-height: 140px;
+  }
+}
+</style>
+
+</body>
+</html>
